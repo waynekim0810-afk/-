@@ -4,7 +4,9 @@ This file provides guidance to Claude Code and other AI assistants working in th
 
 ## Repository Status
 
-This repository is newly initialized and currently empty. This `CLAUDE.md` serves as a foundation to be expanded as the project grows.
+This repository is newly initialized. The only file present is this `CLAUDE.md`. No source code, dependencies, or build configuration exists yet.
+
+**Last reviewed:** 2026-03-31
 
 ---
 
@@ -33,11 +35,12 @@ When this repository receives its first source code, update this file with:
 
 ### Git Workflow
 
-- Development branch: `claude/add-claude-documentation-zZzV1` (or as specified per session)
+- **Active development branch:** `claude/add-claude-documentation-bVH5v` (current session)
 - Always commit with clear, descriptive messages explaining *why* the change was made.
 - Push with: `git push -u origin <branch-name>`
 - Do **not** push to `main`/`master` without explicit user permission.
 - Do **not** create pull requests unless the user explicitly asks.
+- Branch names for Claude sessions follow the pattern: `claude/<task-slug>-<id>`
 
 ### Code Conventions
 
@@ -70,3 +73,4 @@ As the project evolves, keep this file current:
 - After establishing a tech stack, document setup and run commands.
 - After defining code style rules or linting config, document conventions here.
 - After adding CI/CD, document how pipelines work and what must pass before merging.
+- Update the **Last reviewed** date whenever this file is meaningfully changed.
