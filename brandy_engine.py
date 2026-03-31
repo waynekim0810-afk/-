@@ -40,13 +40,14 @@ MAX_TOKENS = 4096
 # Brandy's profile — customize this!
 BRANDY_PROFILE = """
 Name: Brandy
-Personality: [ADD: playful? calm? goofy? describe Brandy's vibe]
-Breed: [ADD: breed]
-Age: [ADD: age]
-Favorite things: [ADD: toys, treats, activities]
-Funny quirks: [ADD: what makes Brandy unique]
-Owner voice/tone: [ADD: funny, wholesome, educational, sarcastic, etc.]
-Target audience: Dog lovers, pet parents, [ADD: specific niche]
+Personality: Goofy — always clowning around, big derpy energy
+Breed: Greyhound
+Age: 5
+Favorite things: Toys, treats, walkies, spiky plants
+Funny quirks: Brindle coat that makes her look extra dramatic; classic greyhound
+  zoomies-to-dead-sleep pipeline; obsessed with spiky plants for no reason
+Owner voice/tone: Wholesome and warm — celebrating the weird, wonderful greyhound life
+Target audience: Dog lovers, greyhound lovers, sighthound fans
 """
 
 PLATFORM_SPECS = {
